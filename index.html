@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Infrastructure Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Enterprise IT Troubleshooting Demo</p>
+    <h1>AI Infrastructure Assistant</h1>
+    <p class="sub">A browser-based assistant for common Windows infrastructure issues.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>Analyze an Infrastructure Issue</h2>
+    <form id="form">
+      <label>Category
+        <select id="category">
+          <option value="ad">Active Directory</option>
+          <option value="dns">DNS</option>
+          <option value="gpo">Group Policy</option>
+          <option value="pam">PAM360</option>
+          <option value="ec">Endpoint Central</option>
+          <option value="ws">Windows Server</option>
+        </select>
+      </label>
+
+      <label>Problem description
+        <textarea id="problem" rows="5" placeholder="Example: Domain Controller replication is failing." required></textarea>
+      </label>
+
+      <button type="submit">Analyze Issue</button>
+    </form>
+  </section>
+
+  <section id="results" class="hidden">
+    <div class="summary card">
+      <div>
+        <p class="eyebrow">Issue Summary</p>
+        <h2 id="title"></h2>
+      </div>
+      <span id="risk"></span>
+    </div>
+
+    <div class="grid">
+      <article class="card"><h3>Possible Causes</h3><ul id="causes"></ul></article>
+      <article class="card"><h3>Recommended Checks</h3><ul id="checks"></ul></article>
+      <article class="card"><h3>Suggested Commands</h3><div id="commands"></div></article>
+      <article class="card"><h3>Recommended Action</h3><p id="action"></p></article>
+    </div>
+  </section>
+</main>
+
+<footer>Built with HTML, CSS and JavaScript. No external API required.</footer>
+<script src="script.js"></script>
+</body>
+</html>
