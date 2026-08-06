@@ -33,3 +33,5 @@ This is an offline demonstration project. It does not use a real AI model or ext
 - Copy buttons for PowerShell commands
 - Export analysis to PDF
 - Troubleshooting history
+
+- _Last updated: August 2026_
